@@ -1,0 +1,20 @@
+services:
+
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: dblab
+      POSTGRES_USER: dbuser
+      POSTGRES_PASSWORD: dbpassword
+    ports:
+      - "2345:5432"
+
+  web:
+    build: ./web
+    command: python manage.py runserver 0.0.0.0:8000
+    volumes:
+      - ./web:/app
+    ports:
+      - "8000:8000"
+    depends_on:
+      - db

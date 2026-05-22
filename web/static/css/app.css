@@ -1,0 +1,21 @@
+body {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+
+.hero-gradient {
+    background: linear-gradient(135deg, #1e293b, #0f172a);
+}
+
+.carousel {
+  margin-bottom: 6rem;
+}
+
+.carousel-caption {
+  bottom: 3rem;
+  z-index: 10;
+}
+
+.carousel-item {
+  height: 32rem;
+}

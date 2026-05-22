@@ -1,0 +1,129 @@
+{% extends "base.html" %}
+
+{% load static %}
+
+{% block content %}
+<main>
+    <div id="myCarousel" class="carousel slide mb-6" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button
+                    type="button"
+                    data-bs-target="#myCarousel"
+                    data-bs-slide-to="0"
+                    class="active"
+                    aria-current="true"
+                    aria-label="Slide 1"
+            ></button>
+            <button
+                    type="button"
+                    data-bs-target="#myCarousel"
+                    data-bs-slide-to="1"
+                    aria-label="Slide 2"
+            ></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="{% static 'img/1.jpg' %}"
+                     class="d-block mx-auto"
+                     style="object-fit: cover; width: 100%; height: 500px;">
+                <div class="container">
+                    <div class="carousel-caption text-start">
+                        <h1>Example headline.</h1>
+                        <p class="opacity-75">
+                            Some representative placeholder content for the first slide of
+                            the carousel.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="{% static 'img/2.jpg' %}"
+                     class="d-block mx-auto"
+                     style="object-fit: cover; width: 100%; height: 500px;">
+                <div class="container">
+                    <div class="carousel-caption text-start">
+                        <h1>Another example headline.</h1>
+                        <p>
+                            Some representative placeholder content for the second slide
+                            of the carousel.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button
+                class="carousel-control-prev"
+                type="button"
+                data-bs-target="#myCarousel"
+                data-bs-slide="prev"
+        >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button
+                class="carousel-control-next"
+                type="button"
+                data-bs-target="#myCarousel"
+                data-bs-slide="next"
+        >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+    <div class="container marketing">
+        <div class="row mb-5 align-items-center">
+            <div class="col-md-7">
+                <h2 class="fw-normal lh-1">
+                    Monitor your usage
+                </h2>
+                <p class="lead">
+                    Stay in control of your energy consumption with our live dashboard.
+                    Track daily and monthly usage, spot peaks, and get personalized tips
+                    to reduce your bill — all in one place.
+                </p>
+            </div>
+            <div class="col-md-5">
+                <img src="{% static 'img/dashboard.jpg' %}"
+                     class="featurette-image img-fluid mx-auto d-block"
+                     alt="Monitor your usage">
+            </div>
+        </div>
+        <hr class="mb-5">
+        <div class="row mb-5 align-items-center">
+            <div class="col-md-7 order-md-2">
+                <h2 class="fw-normal lh-1">
+                    Manage your contracts
+                </h2>
+                <p class="lead">
+                    View and update your active plans, add a new supply point, or switch
+                    to a greener tariff — all online, in minutes. No phone calls, no
+                    paperwork, no waiting.
+                </p>
+            </div>
+            <div class="col-md-5 order-md-1">
+                <img src="{% static 'img/contracts.jpg' %}"
+                     class="featurette-image img-fluid mx-auto d-block"
+                     alt="Manage your contracts">
+            </div>
+        </div>
+        <hr class="mb-5">
+        <div class="row mb-5 align-items-center">
+            <div class="col-md-7">
+                <h2 class="featurette-heading fw-normal lh-1">
+                    Pay and stay on top
+                </h2>
+                <p class="lead">
+                    Access your full billing history, download invoices as PDF, and pay
+                    securely with your preferred method. Set up automatic payments and
+                    never miss a due date again.
+                </p>
+            </div>
+            <div class="col-md-5">
+                <img src="{% static 'img/invoices.jpg' %}"
+                     class="featurette-image img-fluid mx-auto d-block"
+                     alt="Pay and stay on top">
+            </div>
+        </div>
+    </div>
+</main>
+{% endblock %}

@@ -1,0 +1,14 @@
+<header>
+    <nav class="navbar navbar-expand-md fixed-top navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="/">OneEnergy</a>
+            <div>
+                {% url 'home' as home_page %}
+                {% if request.path == home_page %}
+                    <a class="btn btn-outline-light btn-sm me-2 px-3" href="{% url 'login' %}">Login</a>
+                    <a class="btn btn-primary btn-sm px-3" href="{% url 'register' %}">Register</a>
+                {% endif %}
+            </div>
+        </div>
+    </nav>
+</header>
